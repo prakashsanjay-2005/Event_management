@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-gray-900 font-sans tracking-tight overflow-x-hidden;
+  }
+  ::selection {
+    @apply bg-brand-100 text-brand-700;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply relative overflow-hidden bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-brand-400 text-white font-semibold py-3 px-8 rounded-2xl shadow-xl shadow-brand-500/30 transition-all duration-300 transform hover:-translate-y-1 active:scale-95 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 flex items-center justify-center gap-2;
+  }
+  
+  .btn-secondary {
+    @apply bg-white/80 backdrop-blur-md hover:bg-white text-gray-700 font-semibold py-3 px-8 border border-gray-200/50 rounded-2xl shadow-lg transition-all duration-300 transform hover:-translate-y-0.5 active:scale-95 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 flex items-center justify-center gap-2;
+  }
+  
+  .input-field {
+    @apply mt-1 block w-full rounded-2xl border-gray-100 bg-white/70 backdrop-blur-md shadow-sm focus:border-brand-500 focus:ring-brand-500 sm:text-sm py-3 px-5 border transition-all duration-200 hover:bg-white focus:bg-white placeholder:text-gray-400;
+  }
+
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-2xl border border-white/40 shadow-[0_8px_32px_0_rgba(31,38,135,0.07)];
+  }
+
+  .vibrant-glow {
+    @apply absolute blur-[120px] opacity-60 mix-blend-multiply pointer-events-none;
+  }
+  
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-600 via-royal-500 to-accent-500;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1; 
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8; 
+}
